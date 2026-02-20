@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    outline: none;
+}
+
+body {
+
+    font-family: Arial, sans-serif;
+    background: linear-gradient(156deg, rgba(19, 19, 51, 1) 15%, rgba(25, 89, 84, 1) 48%, rgba(230, 120, 41, 1) 80%);
+    color: #ffffff;
+    margin: 0;
+    padding: 15px;
+}
+
+header {
+    padding: 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+
+li {
+    list-style: none;
+    padding: 2px;
+    text-align: center;
+}
+
+a {
+    color: #ffffff;
+    align-items: center;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+
+p {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+     margin: 5px auto;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0;
+}
+
+.sobre-nos {
+    background-color: #333333;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.nossos-produtos {
+    background-color: #444444;
+    padding: 40px;
+    border-radius: 8px;
+}
+
+
+
+.contact {
+    background-color: #555555;
+    padding: 40px;
+    border-radius: 8px;
+    margin-top: 16px;
+}
+
+h1 {
+    color: #ffffff;
+    text-align: left;
+    margin-bottom: 5px;
+    padding: 5px;
+    background-color: green;
+    border-radius: 10px;
+}
+
+.superior {
+    text-align: center;
+}
+
+nav {
+    background-color: #222222;
+    padding: 5px;
+    border-radius: 8px;
+     margin: 0 auto;
+
+}
+
+main {
+    max-width: 1295px;
+    margin: 0 auto;
+
+}
+
+.logo {
+    width: 400px;
+    height: auto;
+    margin-bottom: 0px;
+}
+
+@media screen and (max-width: 578px) {
+    .logo {
+        width: 100%;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+        margin: auto;
+    }
+
+    ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+}
